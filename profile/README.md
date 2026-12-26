@@ -1,9 +1,9 @@
-[![TryonFlow](https://raw.githubusercontent.com/TryonFlow/.github/main/profile/tryonflow.png)](https://tryonflow-site.pages.dev/)
+[![TryonFlow](https://raw.githubusercontent.com/TryonFlow/.github/main/profile/tryonflow.png)](https://tryonflow.com/)
 
 <p align="center">
-  <a href="https://tryonflow-site.pages.dev/"><strong>Visite o site</strong></a> &nbsp; · &nbsp;
-  <a href="https://tryonflow-site.pages.dev/#discovery">Experimente o Tryon Discovery</a> &nbsp; · &nbsp;
-  <a href="https://tryonflow-site.pages.dev/#contato">Fale com a equipe</a>
+  <a href="https://tryonflow.com/"><strong>Visite o site</strong></a> &nbsp; · &nbsp;
+  <a href="https://tryonflow.com/#discovery">Experimente o Tryon Discovery</a> &nbsp; · &nbsp;
+  <a href="https://tryonflow.com/#contato">Fale com a equipe</a>
 </p>
 
 ## Crie fluxos. Padronize. Automatize.
@@ -26,4 +26,4 @@ Investigamos falhas recorrentes com seu time, revisamos a arquitetura e acompanh
 
 ### Por onde começar?
 
-Escolha uma tarefa que gera retrabalho. No [Tryon Discovery](https://tryonflow-site.pages.dev/#discovery), você responde a algumas perguntas e prepara um resumo para conversar com a nossa equipe.
+Escolha uma tarefa que gera retrabalho. No [Tryon Discovery](https://tryonflow.com/#discovery), você responde a algumas perguntas e prepara um resumo para conversar com a nossa equipe.
