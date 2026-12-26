@@ -1,4 +1,4 @@
-[![Tryon Labs](https://raw.githubusercontent.com/Tryon-Labs/.github/main/profile/tryon-labs.png)](https://tryon-labs.github.io/)
+[![Tryon Labs](https://raw.githubusercontent.com/Tryon-Labs/.github/main/profile/tryon-labs.png?v=3)](https://tryon-labs.github.io/)
 
 **Consultoria em tecnologia, desenvolvimento de aplicações e inteligência artificial para empresas.**
 
