@@ -1,36 +1,24 @@
 [![Tryon Labs](https://raw.githubusercontent.com/Tryon-Labs/.github/main/profile/tryon-labs.png?v=3)](https://tryon-labs.github.io/)
 
-**Consultoria em tecnologia, desenvolvimento de aplicações e inteligência artificial para empresas.**
+**Crie fluxos. Padronize. Automatize.**
 
-Em que parte do trabalho sua equipe mais perde tempo? Acompanhamos o processo, identificamos o que pode melhorar e construímos uma primeira versão para testar com quem vai usá-la.
+A Tryon Labs é uma consultoria de processos e tecnologia. Trabalhamos com equipes de negócio e engenharia para eliminar etapas desnecessárias, reduzir o trabalho manual e resolver falhas recorrentes.
 
-[Conheça a Tryon Labs ↗](https://tryon-labs.github.io/) · [Fale com a equipe ↗](https://tryon-labs.github.io/#contato)
+[Conheça a Tryon Labs](https://tryon-labs.github.io/) · [Veja exemplos de fluxos](https://tryon-labs.github.io/#laboratorio) · [Fale com a equipe](https://tryon-labs.github.io/#contato)
 
-## Quem somos
+## Onde o trabalho trava hoje?
 
-Criamos a Tryon Labs para trabalhar diretamente com quem conhece a operação de cada empresa. Reunimos experiência em liderança técnica, desenvolvimento de aplicações e integração de sistemas.
-
-- [Venicyus Paz](https://www.linkedin.com/in/venicyus-paz-752aa9110/) · Liderança de engenharia, comércio eletrônico e logística.
-- [Carlos Henrique](https://github.com/Toxhorn) · Aplicações web e APIs com React, Node.js e Express.
-- [Geovane Alves (GVN)](https://github.com/geovanealves) · Desenvolvimento com React, Angular, Node.js, SQL Server e MongoDB.
-
-## Onde podemos ajudar
-
-| Desafio da equipe | Como podemos ajudar |
+| Desafio | Como trabalhamos com sua equipe |
 | --- | --- |
-| Decidir por onde começar | Mapear gargalos, avaliar a arquitetura e priorizar o investimento em tecnologia. |
-| Digitar os mesmos dados em vários sistemas | Integrar ferramentas, automatizar conferências e sinalizar exceções. |
-| Coordenar uma operação que já não cabe em planilhas | Desenvolver uma aplicação sob medida, com fluxos e permissões para cada função. |
-| Ler e classificar grandes volumes de documentos | Testar IA para extrair informações, indicar a fonte e encaminhar dúvidas para revisão humana. |
+| Cada área segue um procedimento diferente | Desenhamos fluxos de trabalho com critérios de entrada, responsáveis, prazos e regras para exceções. |
+| Dados passam de uma planilha para outra | Integramos ferramentas e desenvolvemos aplicações para que um registro acompanhe o processo inteiro. |
+| Solicitações se acumulam na fila | Testamos IA para classificar mensagens, localizar informações e preparar respostas para revisão humana. |
+| A mesma falha volta a acontecer | Investigamos a causa com o time técnico, revisamos a arquitetura e criamos testes para evitar que o erro se repita. |
 
-## Como avaliamos o resultado
+## Como começamos
 
-Antes do piloto, combinamos o que medir. Em uma triagem de documentos, por exemplo, acompanhamos o tempo até a conclusão, quantas correções foram necessárias e o custo por documento. Esses dados orientam a próxima entrega.
+Escolhemos um processo com a equipe que o executa e medimos o que acontece hoje. Em um fluxo de pedidos, por exemplo, podemos acompanhar quanto tempo passa entre o pagamento e a liberação para expedição.
 
-## Produtos em estudo
+Depois, testamos um piloto, comparamos os resultados e documentamos o novo fluxo. Podemos conduzir a implementação ou acompanhar o time de engenharia da sua empresa.
 
-Também exploramos oportunidades de criar software por assinatura (SaaS) para tarefas que se repetem em diferentes empresas. Até onde um agente de IA pode executar uma tarefa e em que momento deve pedir aprovação? [Veja um exemplo no laboratório](https://tryon-labs.github.io/#laboratorio).
-
-## Contato
-
-[Fale com Venicyus Paz pelo LinkedIn](https://www.linkedin.com/in/venicyus-paz-752aa9110/). Para começar, conte qual tarefa se repete na sua empresa e o que sua equipe gostaria de melhorar.
+[Qual processo você quer melhorar primeiro?](https://tryon-labs.github.io/#contato)
