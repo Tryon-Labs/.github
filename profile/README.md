@@ -1,10 +1,10 @@
-[![Tryon Labs](https://raw.githubusercontent.com/Tryon-Labs/.github/main/profile/tryon-labs.png?v=3)](https://tryon-labs.github.io/)
+[![TryonFlow](https://raw.githubusercontent.com/Tryon-Labs/.github/main/profile/tryon-labs.png?v=4)](https://tryon-labs.github.io/)
 
 **Crie fluxos. Padronize. Automatize.**
 
-A Tryon Labs é uma consultoria de processos e tecnologia. Trabalhamos com equipes de negócio e engenharia para eliminar etapas desnecessárias, reduzir o trabalho manual e resolver falhas recorrentes.
+A TryonFlow é uma consultoria de processos e tecnologia. Trabalhamos com equipes de negócio e engenharia para eliminar etapas desnecessárias, reduzir o trabalho manual e resolver falhas recorrentes.
 
-[Conheça a Tryon Labs](https://tryon-labs.github.io/) · [Veja exemplos de fluxos](https://tryon-labs.github.io/#laboratorio) · [Fale com a equipe](https://tryon-labs.github.io/#contato)
+[Conheça a TryonFlow](https://tryon-labs.github.io/) · [Experimente o Tryon Discovery](https://tryon-labs.github.io/#discovery) · [Fale com a equipe](https://tryon-labs.github.io/#contato)
 
 ## Onde o trabalho trava hoje?
 
