@@ -1,10 +1,10 @@
-[![TryonFlow](https://raw.githubusercontent.com/Tryon-Labs/.github/main/profile/tryon-labs.png?v=4)](https://tryon-labs.github.io/)
+[![TryonFlow](https://raw.githubusercontent.com/TryonFlow/.github/main/profile/tryon-labs.png?v=4)](https://tryonflow.github.io/)
 
 **Crie fluxos. Padronize. Automatize.**
 
 A TryonFlow é uma consultoria de processos e tecnologia. Trabalhamos com equipes de negócio e engenharia para eliminar etapas desnecessárias, reduzir o trabalho manual e resolver falhas recorrentes.
 
-[Conheça a TryonFlow](https://tryon-labs.github.io/) · [Experimente o Tryon Discovery](https://tryon-labs.github.io/#discovery) · [Fale com a equipe](https://tryon-labs.github.io/#contato)
+[Conheça a TryonFlow](https://tryonflow.github.io/) · [Experimente o Tryon Discovery](https://tryonflow.github.io/#discovery) · [Fale com a equipe](https://tryonflow.github.io/#contato)
 
 ## Onde o trabalho trava hoje?
 
@@ -21,4 +21,4 @@ Escolhemos um processo com a equipe que o executa e medimos o que acontece hoje.
 
 Depois, testamos um piloto, comparamos os resultados e documentamos o novo fluxo. Podemos conduzir a implementação ou acompanhar o time de engenharia da sua empresa.
 
-[Qual processo você quer melhorar primeiro?](https://tryon-labs.github.io/#contato)
+[Qual processo você quer melhorar primeiro?](https://tryonflow.github.io/#contato)
