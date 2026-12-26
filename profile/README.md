@@ -1,29 +1,27 @@
 [![TryonFlow](https://raw.githubusercontent.com/TryonFlow/.github/main/profile/tryonflow.png)](https://tryonflow.com/)
 
 <p align="center">
-  <a href="https://tryonflow.com/"><strong>Visite o site</strong></a> &nbsp; · &nbsp;
-  <a href="https://tryonflow.com/#discovery">Experimente o Tryon Discovery</a> &nbsp; · &nbsp;
+  <a href="https://tryonflow.com/"><strong>tryonflow.com</strong></a> &nbsp; · &nbsp;
+  <a href="https://tryonflow.com/#metodo">Nosso método</a> &nbsp; · &nbsp;
   <a href="https://tryonflow.com/#contato">Fale com a equipe</a>
 </p>
 
-## Crie fluxos. Padronize. Automatize.
+## Consultoria em processos e soluções digitais
 
-Ajudamos empresas a entender onde o trabalho trava e a escolher o que vale a pena automatizar. Trabalhamos com quem executa o processo, desde o primeiro diagnóstico até a entrega do software.
+Um cliente pede um orçamento pelo site. Alguém copia os dados para uma planilha, avisa a equipe de vendas e cobra uma resposta. Quando o pedido atrasa, onde encontrar o motivo?
 
-### Como podemos ajudar
+Na TryonFlow, acompanhamos casos como esse com quem faz o trabalho. Identificamos as esperas, simplificamos as etapas e desenvolvemos o software que conecta as equipes.
 
-**Sites e aplicações**
+### O que fazemos
 
-Criamos páginas para apresentar serviços e captar pedidos de orçamento. Também desenvolvemos aplicações para acompanhar cada pedido até a entrega.
+| Sua prioridade | Como podemos ajudar |
+| --- | --- |
+| Receber e acompanhar pedidos | Criamos sites, páginas de campanha e aplicações sob medida. |
+| Reduzir o trabalho manual | Integramos sistemas e usamos IA para organizar solicitações e preparar respostas para revisão. |
+| Resolver falhas recorrentes | Revisamos a arquitetura com sua equipe de engenharia e acompanhamos a implementação. |
 
-**Integrações e automação com IA**
+### Qual processo você quer melhorar?
 
-Conectamos os sistemas que sua equipe já usa. Um pedido recebido pelo site pode entrar direto no sistema de vendas, com um resumo preparado por IA para a equipe revisar.
+O **[Tryon Discovery](https://tryonflow.com/#discovery)** faz três perguntas e sugere um primeiro passo. Você pode revisar o resumo antes de abrir o WhatsApp.
 
-**Consultoria de engenharia**
-
-Investigamos falhas recorrentes com seu time, revisamos a arquitetura e acompanhamos a implementação das melhorias.
-
-### Por onde começar?
-
-Escolha uma tarefa que gera retrabalho. No [Tryon Discovery](https://tryonflow.com/#discovery), você responde a algumas perguntas e prepara um resumo para conversar com a nossa equipe.
+Para conversar sobre um projeto, use o [canal de contato](https://tryonflow.com/#contato). Evite publicar dados de clientes ou credenciais em issues.
