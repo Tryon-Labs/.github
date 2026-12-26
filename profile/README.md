@@ -1,24 +1,29 @@
-[![TryonFlow](https://raw.githubusercontent.com/TryonFlow/.github/main/profile/tryon-labs.png?v=4)](https://tryonflow.github.io/)
+[![TryonFlow](https://raw.githubusercontent.com/TryonFlow/.github/main/profile/tryonflow.png)](https://tryonflow-site.pages.dev/)
 
-**Crie fluxos. Padronize. Automatize.**
+<p align="center">
+  <a href="https://tryonflow-site.pages.dev/"><strong>Visite o site</strong></a> &nbsp; · &nbsp;
+  <a href="https://tryonflow-site.pages.dev/#discovery">Experimente o Tryon Discovery</a> &nbsp; · &nbsp;
+  <a href="https://tryonflow-site.pages.dev/#contato">Fale com a equipe</a>
+</p>
 
-A TryonFlow é uma consultoria de processos e tecnologia. Trabalhamos com equipes de negócio e engenharia para eliminar etapas desnecessárias, reduzir o trabalho manual e resolver falhas recorrentes.
+## Crie fluxos. Padronize. Automatize.
 
-[Conheça a TryonFlow](https://tryonflow.github.io/) · [Experimente o Tryon Discovery](https://tryonflow.github.io/#discovery) · [Fale com a equipe](https://tryonflow.github.io/#contato)
+Ajudamos empresas a entender onde o trabalho trava e a escolher o que vale a pena automatizar. Trabalhamos com quem executa o processo, desde o primeiro diagnóstico até a entrega do software.
 
-## Onde o trabalho trava hoje?
+### Como podemos ajudar
 
-| Desafio | Como trabalhamos com sua equipe |
-| --- | --- |
-| Cada área segue um procedimento diferente | Desenhamos fluxos de trabalho com critérios de entrada, responsáveis, prazos e regras para exceções. |
-| Dados passam de uma planilha para outra | Integramos ferramentas e desenvolvemos aplicações para que um registro acompanhe o processo inteiro. |
-| Solicitações se acumulam na fila | Testamos IA para classificar mensagens, localizar informações e preparar respostas para revisão humana. |
-| A mesma falha volta a acontecer | Investigamos a causa com o time técnico, revisamos a arquitetura e criamos testes para evitar que o erro se repita. |
+**Sites e aplicações**
 
-## Como começamos
+Criamos páginas para apresentar serviços e captar pedidos de orçamento. Também desenvolvemos aplicações para acompanhar cada pedido até a entrega.
 
-Escolhemos um processo com a equipe que o executa e medimos o que acontece hoje. Em um fluxo de pedidos, por exemplo, podemos acompanhar quanto tempo passa entre o pagamento e a liberação para expedição.
+**Integrações e automação com IA**
 
-Depois, testamos um piloto, comparamos os resultados e documentamos o novo fluxo. Podemos conduzir a implementação ou acompanhar o time de engenharia da sua empresa.
+Conectamos os sistemas que sua equipe já usa. Um pedido recebido pelo site pode entrar direto no sistema de vendas, com um resumo preparado por IA para a equipe revisar.
 
-[Qual processo você quer melhorar primeiro?](https://tryonflow.github.io/#contato)
+**Consultoria de engenharia**
+
+Investigamos falhas recorrentes com seu time, revisamos a arquitetura e acompanhamos a implementação das melhorias.
+
+### Por onde começar?
+
+Escolha uma tarefa que gera retrabalho. No [Tryon Discovery](https://tryonflow-site.pages.dev/#discovery), você responde a algumas perguntas e prepara um resumo para conversar com a nossa equipe.
